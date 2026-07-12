@@ -1,0 +1,8 @@
+{
+    "nameFieldRegisterPage": "[data-testid='nome']",
+    "emailFieldRegisterPage": "[data-testid='email']",
+    "passwordFieldRegisterPage": "[data-testid='password']",
+    "registerAsAdminRegisterPage": "[data-testid='checkbox']",
+    "registerButtonRegisterPage": "[data-testid='cadastrar']",
+    "registeredWithSuccessToastMessage": ".alert:contains('Cadastro realizado com sucesso')"
+}

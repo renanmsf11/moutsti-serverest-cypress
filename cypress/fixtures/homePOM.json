@@ -1,0 +1,7 @@
+{
+    "searchProductsButtonHomePage": "[data-testid='botaoPesquisar']",
+    "listProductsButton": "[data-testid='listar-produtos']",
+    "reportsButton": "[data-testid='link-relatorios']",
+    "registerProductsButton": "[data-testid='cadastrar-produtos']",
+    "logoutButtonHomePage": "[data-testid='logout']"
+}

@@ -1,0 +1,6 @@
+{
+    "emailFieldLoginPage": "[data-testid='email']",
+    "passwordFieldLoginPage": "[data-testid='senha']",
+    "submitFieldLoginPage": "[data-testid='entrar']",
+    "registerButtonLoginPage": "[data-testid='cadastrar']"
+}
